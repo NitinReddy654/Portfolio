@@ -733,12 +733,53 @@
     <section id="contact" class="contact-section" aria-labelledby="contact-title">
       <div class="contact-copy">
         <p class="eyebrow">Contact</p>
-        <h2 id="contact-title">Want to dig into the code?</h2>
-        <p>I keep my repositories organized so the READMEs, APIs, tests, benchmarks, and deployment files are easy to inspect directly.</p>
+        <h2 id="contact-title">Let&apos;s talk about systems, data, and AI work.</h2>
+        <p>Send me a note about an opportunity, project, interview, or code review. I check email regularly and keep my GitHub active with the projects behind this portfolio.</p>
+        <div class="contact-methods" aria-label="Direct contact details">
+          <a class="contact-method" href="mailto:bommidinitin@ufl.edu">
+            <span class="contact-mark">EM</span>
+            <span><strong>Email</strong><em>bommidinitin@ufl.edu</em></span>
+          </a>
+          <a class="contact-method" href="tel:+13527219890">
+            <span class="contact-mark">PH</span>
+            <span><strong>Phone</strong><em>+1 (352) 721-9890</em></span>
+          </a>
+          <a class="contact-method" href="https://github.com/NitinReddy654" target="_blank" rel="noreferrer">
+            <span class="contact-mark">GH</span>
+            <span><strong>GitHub</strong><em>github.com/NitinReddy654</em></span>
+          </a>
+        </div>
       </div>
-      <div class="contact-actions">
-        <a class="btn primary" href="https://github.com/NitinReddy654" target="_blank" rel="noreferrer">My GitHub</a>
-        <a class="btn secondary" href="https://github.com/NitinReddy654/Portfolio" target="_blank" rel="noreferrer">This site repo</a>
+      <div class="contact-form-card">
+        <div class="form-heading">
+          <span>Quick message</span>
+          <strong>Write directly to my inbox.</strong>
+        </div>
+        <form class="contact-form" data-contact-form>
+          <label>
+            <span>Your name</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Jane Doe" required>
+          </label>
+          <label>
+            <span>Your email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="jane@example.com" required>
+          </label>
+          <label>
+            <span>Topic</span>
+            <select name="topic" required>
+              <option value="Portfolio conversation">Portfolio conversation</option>
+              <option value="Internship or full-time role">Internship or full-time role</option>
+              <option value="Project collaboration">Project collaboration</option>
+              <option value="Code or repository question">Code or repository question</option>
+            </select>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Tell me what you want to discuss..." required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send email</button>
+          <p class="contact-note" data-contact-status>Opens your email app with the message prefilled.</p>
+        </form>
       </div>
     </section>
   </main>
@@ -768,6 +809,31 @@
         if (event.target === profileDialog && typeof profileDialog.close === "function") {
           profileDialog.close();
         }
+      });
+    }
+
+    const contactForm = document.querySelector("[data-contact-form]");
+
+    if (contactForm) {
+      contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const formData = new FormData(contactForm);
+        const name = String(formData.get("name") || "").trim();
+        const email = String(formData.get("email") || "").trim();
+        const topic = String(formData.get("topic") || "Portfolio conversation").trim();
+        const message = String(formData.get("message") || "").trim();
+        const status = contactForm.querySelector("[data-contact-status]");
+        const subject = encodeURIComponent(`Portfolio contact: ${topic}`);
+        const body = encodeURIComponent(
+          `Hi Nitin,\n\n${message}\n\nFrom: ${name}\nEmail: ${email}\nTopic: ${topic}`
+        );
+
+        if (status) {
+          status.textContent = "Opening your email app with the message prefilled...";
+        }
+
+        window.location.href = `mailto:bommidinitin@ufl.edu?subject=${subject}&body=${body}`;
       });
     }
 
