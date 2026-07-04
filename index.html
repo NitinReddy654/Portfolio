@@ -1,321 +1,795 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My portfolio of Generative AI, machine learning, data platform, backend reliability, and full-stack engineering projects.">
+  <title>Nitin Reddy Bommidi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="wrapper">
+  <header class="site-header">
+    <div class="header-shell">
+      <a class="brand" href="#top" aria-label="Nitin Reddy Bommidi portfolio home">
+        <span class="brand-emblem" aria-hidden="true">
+          <span class="brand-n">N</span>
+        </span>
+        <span class="brand-name">
+          <span class="brand-name-main">
+            <span>Nitin</span>
+            <span>Reddy</span>
+            <span>Bommidi</span>
+          </span>
+          <span class="brand-name-sub">AI / ML / data / reliability</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="https://github.com/NitinReddy654" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </header>
 
-        <div class="container">
-            <div class="navbar">
-                <div class="logo-container">
-                    <img src="./pw/images/userAsset/N.png" class="logo">
-                    <div class="logo-text">
-                        itin Reddy
-                    </div>
-                </div>
-                <div class="nav-items">
-                        <div><a href="#projects">Projects</a></div>
-                        <div><a href="#skills">skills</a></div>
-                        <div><a href="#contactme">Contact Me</a></div>
-                </div>      
-            </div>
-
-            <div class="hero-section">
-              <div class="faded-text">Nitin Reddy</div>
-              <div class="hero-section-left">
-                <div class="hero-section-heading">
-                    Hi! Nitin Reddy
-                </div>
-                <div class="hero-section-heading hero-section-sub-heading">
-                    I am a <span class="role"></span>
-                </div>
-                <div class="hero-section-decription">
-                I'm a software developer and here is my portfolio website. Here you'll learn about my journey as a software developer.
-                </div>
-
-                <div class="btn-pink" id="btn">
-                Hire me
-                </div>
-              </div>
-
-              
-
-              <div class="hero-section-right">
-                    <div class="absolute icons icon-dots">
-                        <img src="pw/images/userAsset/dots.png" alt="" />
-                      </div>
-                      <div class="absolute icons icon-cube">
-                        <img src="./pw/images/userAsset/cube.png" alt="" />
-                      </div>
-                      <div class="absolute icons icon-circle">
-                        <img src="./pw/images/userAsset/circle.png" alt="" />
-                      </div>
-                      <div class="absolute icons icon-zigzag">
-                        <img src="./pw/images/userAsset/zigzags.png" alt="" />
-                      </div>
-                      <div class="absolute icons icon-plus">
-                        <img src="./pw/images/userAsset/plus.png" alt="" />
-                      </div>
-                      <div class="user-image">
-                        <img src="/pw/images/userAsset/myimage.jpeg" alt="" />
-                      </div>
-              </div>
-            </div>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-label="Profile and system visual">
+        <span class="hero-ring ring-one"></span>
+        <span class="hero-ring ring-two"></span>
+        <button class="hero-portrait-card" type="button" data-photo-open aria-label="Open larger profile photo">
+          <img src="pw/images/userAsset/myimage.jpeg" alt="">
+          <span class="portrait-caption">
+            <span>Nitin Reddy</span>
+            <strong>AI / ML systems</strong>
+            <em>Click to enlarge</em>
+          </span>
+        </button>
+        <span class="hero-node hero-node-a">AI</span>
+        <span class="hero-node hero-node-b">SRE</span>
+        <span class="hero-node hero-node-c">DATA</span>
+        <span class="hero-line hero-line-a"></span>
+        <span class="hero-line hero-line-b"></span>
+        <div class="hero-console">
+          <span>portfolio focus</span>
+          <strong>9 engineered projects</strong>
+          <span>LLM apps / ML models / reliable APIs</span>
         </div>
-      <div id="projects" class="project-section">
-                <h2 class="page-header">Projects</h2>
-
-            <div class="project-container">
-                <div class="project-card" id="project1">
-                    <div class="project-number project-number-right">01</div>
-                    <div class="project-content project-content-left">
-
-                        <div class="project-skills-container">
-                            <img class="project-skill" src="./pw/images/stack/HTML.png" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/CSS.png" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/Javascript.svg" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/Express.png" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/NextJsCircle.png" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/Tailwind.png" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/NodeJs.svg" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/MongoDB.svg" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/Redux.svg" alt="" />
-                            <img class="project-skill" src="./pw/images/stack/Vercel.svg" alt="" />
-                        </div>
-
-                        <h2 class="project-heading">Tint & Orange</h2>
-
-                        <p class="project-subHeading">Its is a car modification copany 
-                            which provide you sheets to protect your car from scratch
-                        </p>
-                        <div class="btn-grp">
-                            <button class="btn-pink btn-project">Read More</button>
-                            <a href="">
-                            <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                            </a>
-                            <a href="">
-                            <i title="Live Link" class="fa-solid fa-link icon"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" id="project2">
-                  <div class="project-number project-number-left">02</div>
-                  <div class="project-content project-content-right">
-                    <div class="project-skill-container">
-                      <img class="project-skill" src="./pw/images/stack/HTML.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/CSS.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Javascript.svg" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/NextJsCircle.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Tailwind.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Redux.svg" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Vercel.svg" alt="" />
-                    </div>
-                    <h2 class="project-heading">Breaking Copyrights</h2>
-                    <p class="project-sub-heading">
-                      A platform to download copyrights free youtube music
-                    </p>
-                    <div class="btn-group">
-                      <button class="btn-pink btn-project">Read More</button>
-                      <a href="">
-                        <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                      </a>
-                      <a href="">
-                        <i title="Live Link" class="fa-solid fa-link icon"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-          
-                <div class="project-card" id="project3">
-                  <div class="project-number project-number-right">03</div>
-                  <div class="project-content project-content-left">
-                    <div class="project-skill-container">
-                      <img class="project-skill" src="./pw/images/stack/HTML.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/CSS.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Javascript.svg" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/NextJsCircle.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Tailwind.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Vercel.svg" alt="" />
-                    </div>
-          
-                    <h2 class="project-heading">Isha Tattva</h2>
-                    <p class="project-sub-heading">
-                      A Website for interior designer to showcase her works and samples
-                    </p>
-                    <div class="btn-group">
-                      <button class="btn-pink btn-project">Read More</button>
-                      <a href="">
-                        <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                      </a>
-                      <a href="">
-                        <i title="Live Link" class="fa-solid fa-link icon"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-          
-                <div class="project-card" id="project4">
-                  <div class="project-number project-number-left">04</div>
-                  <div class="project-content project-content-right">
-                    <div class="project-skill-container">
-                      <img class="project-skill" src="./pw/images/stack/NextJsCircle.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Tailwind.png" alt="" />
-                      <img class="project-skill" src="./pw/images/stack/Vercel.svg" alt="" />
-                    </div>
-                    <h2 class="project-heading">Granit</h2>
-                    <p class="project-sub-heading">
-                      A architectural website to plan your building or home (Hebrew
-                      Language)
-                    </p>
-                    <div class="btn-group">
-                      <button class="btn-pink btn-project">Read More</button>
-                      <a href="">
-                        <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                      </a>
-                      <a href="">
-                        <i title="Live Link" class="fa-solid fa-link icon"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-    
-    </div>
-</div>
-
-  <div id="skills" class="container skills-container">
-    <div class="skill-fade-text">
-      Skills
-    </div>
-    <div class="skill-container-left">
-      <h2 class="skill-heading">
-              <span class="caps">M</span>e and
-              <br />
-              MyTech Stack
-            </h2>
-
-            <div class="skill-subHeading">
-              <p>
-                Hi Everyone My name is Nitin I am a Full Stack Web Developer I
-                have been working for last 3 Years and Currently I am working with a
-                Budding Startup in USA and a full Time Freelancer. Currently I am
-                working on NextJs and Making Beautiful UI-UX are my fey features
-              </p>
-              <br>
-              <p>
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non
-                doloremque aspernatur, maiores voluptatum minus laudantium?
-                Perspiciatis accusamus minima porro dolores necessitatibus, magni
-                dolorem et qui veniam nulla sequi molestiae maxime.
-              </p>
-              <br>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis quidem
-                quos ullam veritatis voluptates tenetur qui ipsa nulla culpa itaque?
-              </p>
-            </div>
-    </div>
-
-    <div class="skill-container-right">
-      <img src="./pw/images/userAsset/blob vector.png" class="blob-style" alt="" />
-
-            <img src="./pw/images/stack/HTML.png" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/CSS.png" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Javascript.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/React.png" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/NodeJs.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Next.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Redux.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Tailwind.png" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Bootstrap.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/MaterialUI.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Express.png" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Git.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Github.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Graphql.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/MongoDB.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Vercel.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/ChartJs.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Bash.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/Docker.svg" alt="" class="skills-logo" />
-            <img src="./pw/images/stack/K8s.svg" alt="" class="skills-logo" />
-    </div>
-
-  </div>
-
-  <div id="contactme"  class="contact-form-container">
-    <div class="container">
-      <h1 class="contact-heading">Contact me</h1>
-      <h3 class="contact-subheading">Questions, thoughts, or just want to say hello?</h3>
-
-      <div class="contact-form">
-        <form action="" class="form">
-          <div class="formfield-container">
-            <input class="formfield" type="text" name="name" id="" placeholder="Enter your Name"/>
-            <input class="formfield" type="email" name="email" id="" placeholder="Enter your Email"/>
-            <input class="formfield" type="text" name="subject" id="" placeholder="Enter your subject"/>
-            <textarea name="message" id="" cols="30" rows="10" class="formfield formfield-textarea" placeholder="Enter your message"></textarea>
-          </div>
-
-          <div>
-            <button type="submit" class="btn-pink" id="submit-btn">
-              Send Message <i class="submit-icon fa-solid fa-paper-plane"></i>
-            </button>
-          </div>
-        </form>
       </div>
-    </div>
-  </div>
-  <footer>
-    <div class="container">
-      <div class="footer-wrapper">
-        <div class="footer-ft">
-          Nitin Reddy
+      <div class="hero-content">
+        <p class="hero-kicker">Generative AI / ML models / data platforms / backend reliability</p>
+        <h1 id="hero-title">I build production-minded AI, ML, and data systems.</h1>
+        <p class="hero-copy">
+          My projects cover incident triage, codebase RAG, LLM evaluation, churn models, energy forecasting, recommendation systems, and microservices, with APIs, tests, metrics, and deployment paths behind the work.
+        </p>
+        <div class="hero-actions" aria-label="Portfolio actions">
+          <a class="btn primary" href="#projects">Explore projects</a>
+          <a class="btn secondary" href="https://github.com/NitinReddy654" target="_blank" rel="noreferrer">View GitHub</a>
         </div>
-
-        <div class="link-wrapper">
-          <div>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#contactme">Contact me</a>
-          </div>
+        <div class="hero-stack" aria-label="Core portfolio focus areas">
+          <span>LangGraph</span>
+          <span>RAG</span>
+          <span>FastAPI</span>
+          <span>MLflow</span>
+          <span>Kafka</span>
+          <span>scikit-learn</span>
+          <span>dbt</span>
         </div>
-
-        <div class="icon-wrapper">
-                <i class="fa-brands fa-linkedin icon"></i>
-                <i class="fa-brands fa-github icon"></i>
-                <i class="fa-brands fa-twitter icon"></i>
-                <i class="fa-brands fa-instagram icon"></i>
-                <i class="fa-regular fa-envelope icon"></i>
-        </div>
-        
       </div>
-    </div>
-  </footer>
-</div>
+    </section>
 
+    <dialog class="photo-dialog" id="profile-photo-dialog" aria-label="Profile photo preview">
+      <div class="photo-modal-card">
+        <button class="photo-close" type="button" data-photo-close aria-label="Close profile photo">Close</button>
+        <div class="photo-frame">
+          <img src="pw/images/userAsset/myimage.jpeg" alt="Nitin Reddy at the University of Florida">
+        </div>
+        <div class="photo-modal-copy">
+          <span>Profile photo</span>
+          <h2>Nitin Reddy Bommidi</h2>
+          <p>AI, ML, data platforms, and reliability-focused engineering.</p>
+        </div>
+      </div>
+    </dialog>
 
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="https://kit.fontawesome.com/58a810656e.js" crossorigin="anonymous"></script>
+    <section class="signal-strip" aria-label="Portfolio signals">
+      <article>
+        <span>01</span>
+        <strong>9 projects</strong>
+        <p>GenAI, ML, data, SRE, and full-stack systems.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <strong>Model work</strong>
+        <p>Forecasting, churn scoring, recommendations, and LLM evaluation.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <strong>Engineered APIs</strong>
+        <p>FastAPI, Spring Boot, Express, service routing, and tests.</p>
+      </article>
+      <article>
+        <span>04</span>
+        <strong>Ops details</strong>
+        <p>Benchmarks, observability, Docker, Kubernetes, and deployment paths.</p>
+      </article>
+    </section>
+
+    <section class="domain-section" aria-labelledby="domain-title">
+      <div class="section-heading">
+        <p class="eyebrow">What I build</p>
+        <h2 id="domain-title">AI, data platforms, and backend systems.</h2>
+      </div>
+      <div class="domain-grid">
+        <article class="domain-card">
+          <div class="domain-icon" aria-hidden="true">AI</div>
+          <span class="domain-kicker genai">Generative AI</span>
+          <h3>LLM systems with retrieval, evaluation, and decision support.</h3>
+          <p>I built projects around agentic incident response, fine-tuning governance, RAG codebase intelligence, OpenAI integration, LangGraph/LangChain workflows, and grounded citations.</p>
+          <div class="domain-tags"><span>RAG</span><span>Agents</span><span>Evaluation</span></div>
+        </article>
+        <article class="domain-card">
+          <div class="domain-icon" aria-hidden="true">ML</div>
+          <span class="domain-kicker data">Data platforms</span>
+          <h3>Batch, streaming, and MLOps pipelines with business outputs.</h3>
+          <p>I used Airflow, dbt, BigQuery, Spark, Kafka, MLflow, quality gates, forecasting, recommendation serving, churn scoring, and operational marts across my data projects.</p>
+          <div class="domain-tags"><span>Forecasting</span><span>dbt</span><span>MLflow</span></div>
+        </article>
+        <article class="domain-card">
+          <div class="domain-icon" aria-hidden="true">SRE</div>
+          <span class="domain-kicker systems">Backend and SRE</span>
+          <h3>Reliable APIs, microservices, observability, and benchmarks.</h3>
+          <p>I worked on FastAPI, Spring Boot, React/Express, Redis, PostgreSQL, Kafka, Docker, Kubernetes, JWT auth, structured logs, and latency-focused backend work.</p>
+          <div class="domain-tags"><span>APIs</span><span>Kafka</span><span>Kubernetes</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">Projects</p>
+        <h2 id="projects-title">Systems I built.</h2>
+        <p>A quick look at the product surface, core workflow, engineering choices, metrics, and repository behind each project.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card genai-card">
+          <div class="project-topline">
+            <span>Generative AI</span>
+            <span>01</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">AI</span>
+            <span class="stage-chip stage-a">RCA</span>
+            <span class="stage-chip stage-b">DB</span>
+            <span class="stage-chip stage-c">OPS</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="IncidentOps AI preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Incident timeline</strong>
+                <p>Alerts -> runbooks -> root cause</p>
+                <div class="window-rows"><span>Correlate</span><span>Retrieve</span><span>Postmortem</span></div>
+                <em>Blast radius</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Agentic RCA</strong>
+                <p>LangGraph + retrieval + memory</p>
+                <div class="window-rows"><span>Runbooks</span><span>pgvector</span><span>mem0</span></div>
+                <em>human review</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Ops output</strong>
+                <p>Telemetry, tracing, and postmortems</p>
+                <div class="window-rows"><span>Prometheus</span><span>Grafana</span><span>Langfuse</span></div>
+                <em>service impact</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">LG</span>LangGraph</span><span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">PG</span>Postgres</span><span><span class="skill-mark">PM</span>Metrics</span></div>
+          </div>
+          <h3>IncidentOps AI</h3>
+          <p>Autonomous incident-response platform that correlates alerts, retrieves runbooks, reasons over service dependencies, proposes root-cause hypotheses, estimates blast radius, and drafts postmortems.</p>
+          <ul class="project-points">
+            <li>LangGraph investigation workflow with human-in-the-loop review.</li>
+            <li>pgvector runbook retrieval, mem0 operational memory, Prometheus/Grafana telemetry, and Langfuse tracing.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">LG</span>LangGraph</span><span><span class="skill-mark">LC</span>LangChain</span><span><span class="skill-mark">AI</span>OpenAI</span><span><span class="skill-mark">PG</span>PostgreSQL</span><span><span class="skill-mark">PV</span>pgvector</span><span><span class="skill-mark">M0</span>mem0</span><span><span class="skill-mark">PM</span>Prometheus</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/IncidentOps-AI" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card genai-card">
+          <div class="project-topline">
+            <span>Generative AI</span>
+            <span>02</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">LLM</span>
+            <span class="stage-chip stage-a">LoRA</span>
+            <span class="stage-chip stage-b">Eval</span>
+            <span class="stage-chip stage-c">UI</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="AlignAI preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Evaluation workflow</strong>
+                <p>Dataset -> tuning -> judge review</p>
+                <div class="window-rows"><span>Readiness</span><span>LoRA / QLoRA</span><span>Human review</span></div>
+                <em>30 tests</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Fine-tuning stack</strong>
+                <p>PEFT + Transformers + PyTorch</p>
+                <div class="window-rows"><span>LoRA</span><span>QLoRA</span><span>OpenAI judge</span></div>
+                <em>3 strategies</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Decision support</strong>
+                <p>Scores -> preferences -> deploy signals</p>
+                <div class="window-rows"><span>8 judge types</span><span>9 signals</span><span>Streamlit flow</span></div>
+                <em>8-page UI</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">HF</span>HF</span><span><span class="skill-mark">PT</span>PyTorch</span><span><span class="skill-mark">ST</span>Streamlit</span></div>
+          </div>
+          <h3>AlignAI</h3>
+          <p>LLM evaluation and enablement platform for dataset readiness, LoRA/QLoRA fine-tuning, LLM-as-a-judge scoring, human preference review, and deployment decision support.</p>
+          <ul class="project-points">
+            <li>30 passing pytest tests and an 8-page Streamlit workflow.</li>
+            <li>3 fine-tuning strategies, 8 judge categories, and 9 deployment signals.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">PT</span>PyTorch</span><span><span class="skill-mark">HF</span>Transformers</span><span><span class="skill-mark">PF</span>PEFT</span><span><span class="skill-mark">LA</span>LoRA</span><span><span class="skill-mark">QL</span>QLoRA</span><span><span class="skill-mark">AI</span>OpenAI</span><span><span class="skill-mark">ST</span>Streamlit</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/AlignAI" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card genai-card">
+          <div class="project-topline">
+            <span>Generative AI</span>
+            <span>03</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">RAG</span>
+            <span class="stage-chip stage-a">Vec</span>
+            <span class="stage-chip stage-b">API</span>
+            <span class="stage-chip stage-c">Code</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="RepoLens AI preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Codebase RAG</strong>
+                <p>Upload -> embed -> cited answer</p>
+                <div class="window-rows"><span>File ingest</span><span>MMR search</span><span>Grounding</span></div>
+                <em>12 file types</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Retrieval layer</strong>
+                <p>ChromaDB + MMR + session isolation</p>
+                <div class="window-rows"><span>Vector store</span><span>Static context</span><span>Citations</span></div>
+                <em>13 endpoints</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Repo health</strong>
+                <p>Supported files and offline checks</p>
+                <div class="window-rows"><span>12 file types</span><span>12 tests</span><span>Health score</span></div>
+                <em>grounded answers</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">LC</span>LangChain</span><span><span class="skill-mark">CH</span>Chroma</span><span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">SQL</span>SQLite</span></div>
+          </div>
+          <h3>RepoLens AI</h3>
+          <p>Codebase-intelligence RAG platform that turns uploaded source files into a searchable, citation-backed knowledge base with session-scoped retrieval and static-analysis context.</p>
+          <ul class="project-points">
+            <li>13 FastAPI endpoints, 12 offline tests, and 12 supported file types.</li>
+            <li>ChromaDB vector isolation, MMR retrieval, grounded citations, and repository health scoring.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">ST</span>Streamlit</span><span><span class="skill-mark">LC</span>LangChain</span><span><span class="skill-mark">CH</span>ChromaDB</span><span><span class="skill-mark">AI</span>OpenAI</span><span><span class="skill-mark">SQ</span>SQLite</span><span><span class="skill-mark">PD</span>Pydantic</span><span><span class="skill-mark">PT</span>pytest</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/RepoLens-AI" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card systems-card">
+          <div class="project-topline">
+            <span>SRE systems</span>
+            <span>04</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">SRE</span>
+            <span class="stage-chip stage-a">Dedup</span>
+            <span class="stage-chip stage-b">Kafka</span>
+            <span class="stage-chip stage-c">Rate</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="AlertPilot preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Alert triage</strong>
+                <p>Dedup -> severity -> service owner</p>
+                <div class="window-rows"><span>Fingerprint</span><span>Route</span><span>Publish</span></div>
+                <em>421 req/s</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Triage services</strong>
+                <p>FastAPI + Redis + Kafka events</p>
+                <div class="window-rows"><span>Dedupe</span><span>Score</span><span>Owner route</span></div>
+                <em>93% coverage</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Latency profile</strong>
+                <p>Fast ingest with fewer lookups</p>
+                <div class="window-rows"><span>3.227 ms p95</span><span>99.87% cut</span><span>Metrics API</span></div>
+                <em>421.65 req/s</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">RD</span>Redis</span><span><span class="skill-mark">KF</span>Kafka</span><span><img src="pw/images/stack/K8s.svg" alt="" class="skill-logo">K8s</span></div>
+          </div>
+          <h3>AlertPilot</h3>
+          <p>Incident-triage platform that deduplicates noisy alerts, scores severity, routes incidents to service owners, publishes high-severity Kafka events, and exposes operational metrics.</p>
+          <ul class="project-points">
+            <li>58 tests, 93% coverage, and 421.65 requests/sec ingestion benchmark.</li>
+            <li>3.227 ms p95 latency and 99.87% database fingerprint lookup reduction.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">RD</span>Redis</span><span><span class="skill-mark">KF</span>Kafka</span><span><span class="skill-mark">DV</span>DVC</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">GX</span>Great Expectations</span><span><span class="skill-mark">PF</span>Prefect</span><span><img src="pw/images/stack/K8s.svg" alt="" class="skill-logo">Kubernetes</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/AlertPilot" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card systems-card">
+          <div class="project-topline">
+            <span>Full stack / SRE</span>
+            <span>05</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">SLO</span>
+            <span class="stage-chip stage-a">React</span>
+            <span class="stage-chip stage-b">API</span>
+            <span class="stage-chip stage-c">Risk</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="IncidentOps Intelligence preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>SLO cockpit</strong>
+                <p>Impact -> burn rate -> priority</p>
+                <div class="window-rows"><span>Snapshot</span><span>Risk score</span><span>Ack state</span></div>
+                <em>36% faster</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Full-stack cockpit</strong>
+                <p>React + Express + Prisma</p>
+                <div class="window-rows"><span>UI ranking</span><span>REST API</span><span>PostgreSQL</span></div>
+                <em>25k incidents</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Frontend tuning</strong>
+                <p>Faster snapshots and smaller bundle</p>
+                <div class="window-rows"><span>36.31% p95</span><span>32.08% bundle</span><span>77.44% build</span></div>
+                <em>SLO pressure</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><img src="pw/images/stack/React.png" alt="" class="skill-logo">React</span><span><img src="pw/images/stack/MaterialUI.svg" alt="" class="skill-logo">MUI</span><span><img src="pw/images/stack/NodeJs.svg" alt="" class="skill-logo">Node</span><span><img src="pw/images/stack/Express.png" alt="" class="skill-logo">Express</span></div>
+          </div>
+          <h3>IncidentOps Intelligence</h3>
+          <p>SLA-aware incident-prioritization cockpit that ranks incidents by severity, customer impact, SLO pressure, acknowledgement state, and error-budget burn.</p>
+          <ul class="project-points">
+            <li>Reduced p95 incident snapshot latency by 36.31% on 25,000 synthetic incidents.</li>
+            <li>32.08% smaller main bundle and 77.44% faster production build.</li>
+          </ul>
+          <div class="tag-list">
+            <span><img src="pw/images/stack/React.png" alt="" class="skill-logo">React</span><span><span class="skill-mark">VT</span>Vite</span><span><img src="pw/images/stack/MaterialUI.svg" alt="" class="skill-logo">Material UI</span><span><img src="pw/images/stack/NodeJs.svg" alt="" class="skill-logo">Node.js</span><span><img src="pw/images/stack/Express.png" alt="" class="skill-logo">Express</span><span><span class="skill-mark">PR</span>Prisma</span><span><span class="skill-mark">PG</span>PostgreSQL</span><span><span class="skill-mark">JS</span>Jest</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/incidentops-intelligence" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card systems-card">
+          <div class="project-topline">
+            <span>Java microservices</span>
+            <span>06</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">Java</span>
+            <span class="stage-chip stage-a">GW</span>
+            <span class="stage-chip stage-b">Kafka</span>
+            <span class="stage-chip stage-c">Audit</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="ReferralFlow preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Referral mesh</strong>
+                <p>Gateway -> providers -> audit trail</p>
+                <div class="window-rows"><span>Clinician auth</span><span>Kafka event</span><span>Notification</span></div>
+                <em>39x lookup</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Spring mesh</strong>
+                <p>Gateway + discovery + service DBs</p>
+                <div class="window-rows"><span>Eureka</span><span>Feign</span><span>MySQL</span></div>
+                <em>Kafka events</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Provider lookup</strong>
+                <p>Indexed matching under load</p>
+                <div class="window-rows"><span>40k providers</span><span>4k referrals</span><span>Audit evidence</span></div>
+                <em>39.30x faster</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">SB</span>Spring</span><span><span class="skill-mark">EU</span>Eureka</span><span><span class="skill-mark">MY</span>MySQL</span><span><span class="skill-mark">RD</span>Redis</span></div>
+          </div>
+          <h3>ReferralFlow</h3>
+          <p>Healthcare referral-coordination backend that authenticates clinicians, matches referrals to providers, emits domain events, records notifications, and preserves audit evidence.</p>
+          <ul class="project-points">
+            <li>Spring Cloud Gateway, Eureka discovery, Feign clients, Kafka consumers, and per-service MySQL ownership.</li>
+            <li>39.30x faster indexed provider lookup on 40,000 providers and 4,000 referrals.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">JV</span>Java 17</span><span><span class="skill-mark">SB</span>Spring Boot</span><span><span class="skill-mark">SC</span>Spring Cloud</span><span><span class="skill-mark">KF</span>Kafka</span><span><span class="skill-mark">MY</span>MySQL</span><span><span class="skill-mark">RD</span>Redis</span><span><span class="skill-mark">ZK</span>Zipkin</span><span><span class="skill-mark">MV</span>Maven</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/REFERRALFLOW" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card data-card">
+          <div class="project-topline">
+            <span>Data platform</span>
+            <span>07</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">dbt</span>
+            <span class="stage-chip stage-a">BQ</span>
+            <span class="stage-chip stage-b">Risk</span>
+            <span class="stage-chip stage-c">CS</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="RetainIQ preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Retention mart</strong>
+                <p>Signals -> churn score -> action</p>
+                <div class="window-rows"><span>Billing</span><span>Usage</span><span>Revenue risk</span></div>
+                <em>25 models</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Warehouse pipeline</strong>
+                <p>Airflow + BigQuery + dbt marts</p>
+                <div class="window-rows"><span>Staging</span><span>Features</span><span>Marts</span></div>
+                <em>25 SQL models</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Retention actions</strong>
+                <p>Churn score to recommendation</p>
+                <div class="window-rows"><span>10 strategies</span><span>Confidence</span><span>Revenue risk</span></div>
+                <em>recovery estimates</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">AF</span>Airflow</span><span><span class="skill-mark">dbt</span>dbt</span><span><span class="skill-mark">BQ</span>BigQuery</span><span><span class="skill-mark">TF</span>Terraform</span></div>
+          </div>
+          <h3>RetainIQ</h3>
+          <p>Customer-retention intelligence platform that turns billing, subscription, product usage, and support signals into churn scoring, revenue-at-risk, recommendations, and dashboard marts.</p>
+          <ul class="project-points">
+            <li>25 dbt SQL models across staging, dimensions, facts, features, and marts.</li>
+            <li>10 retention recommendation strategies with priority, confidence, rationale, and recovery estimates.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">AF</span>Airflow</span><span><span class="skill-mark">BQ</span>BigQuery</span><span><span class="skill-mark">dbt</span>dbt</span><span><span class="skill-mark">SO</span>Soda</span><span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">SK</span>scikit-learn</span><span><span class="skill-mark">TF</span>Terraform</span><span><span class="skill-mark">MB</span>Metabase</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/RetainIQ" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card data-card">
+          <div class="project-topline">
+            <span>Data science / MLOps</span>
+            <span>08</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">Grid</span>
+            <span class="stage-chip stage-a">Forecast</span>
+            <span class="stage-chip stage-b">Drift</span>
+            <span class="stage-chip stage-c">API</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="GridPulse preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Energy forecast</strong>
+                <p>Telemetry -> model -> savings</p>
+                <div class="window-rows"><span>Anomaly</span><span>Drift report</span><span>Health score</span></div>
+                <em>8.70 MAPE</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>MLOps pipeline</strong>
+                <p>Spark + MLflow + Kafka contracts</p>
+                <div class="window-rows"><span>Forecasting</span><span>Drift</span><span>API</span></div>
+                <em>23 features</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Energy signals</strong>
+                <p>Accuracy, tests, and telemetry</p>
+                <div class="window-rows"><span>17,280 rows</span><span>22 tests</span><span>Health score</span></div>
+                <em>8.70% MAPE</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">SP</span>Spark</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">PM</span>Metrics</span></div>
+          </div>
+          <h3>GridPulse Energy Platform</h3>
+          <p>Energy telemetry platform for forecasting, anomaly detection, equipment health scoring, drift reports, prescriptive savings opportunities, streaming contracts, and operational APIs.</p>
+          <ul class="project-points">
+            <li>8.70% MAPE, 17,280 telemetry rows, and 23 engineered model features.</li>
+            <li>22 tests across API, forecasting, streaming, schemas, drift, health scoring, and recommendations.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">PS</span>PySpark</span><span><span class="skill-mark">SK</span>scikit-learn</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">KF</span>Kafka</span><span><span class="skill-mark">AF</span>Airflow</span><span><span class="skill-mark">FL</span>Flask</span><span><span class="skill-mark">PM</span>Prometheus</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/gridpulse" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+
+        <article class="project-card data-card">
+          <div class="project-topline">
+            <span>Recommendations</span>
+            <span>09</span>
+          </div>
+          <div class="project-stage" aria-label="Interactive project preview">
+            <span class="stage-chip stage-main">Rec</span>
+            <span class="stage-chip stage-a">Spark</span>
+            <span class="stage-chip stage-b">Redis</span>
+            <span class="stage-chip stage-c">API</span>
+            <span class="stage-line stage-line-a"></span>
+            <span class="stage-line stage-line-b"></span>
+            <div class="project-window" data-project-preview>
+              <div class="window-tabs" aria-label="ShopGraph preview pages">
+                <button class="window-dot active" type="button" data-preview-tab="0" aria-label="Show workflow preview" aria-pressed="true"></button>
+                <button class="window-dot" type="button" data-preview-tab="1" aria-label="Show build preview" aria-pressed="false"></button>
+                <button class="window-dot" type="button" data-preview-tab="2" aria-label="Show proof preview" aria-pressed="false"></button>
+              </div>
+              <div class="window-page active" data-preview-page="0">
+                <strong>Ranking engine</strong>
+                <p>Clicks -> candidates -> ranked API</p>
+                <div class="window-rows"><span>Train</span><span>Score</span><span>Explain</span></div>
+                <em>8 DAGs</em>
+              </div>
+              <div class="window-page" data-preview-page="1">
+                <strong>Recommendation stack</strong>
+                <p>Spark + Redis + .NET APIs</p>
+                <div class="window-rows"><span>Clickstream</span><span>Candidates</span><span>Ranking</span></div>
+                <em>Redis serving</em>
+              </div>
+              <div class="window-page" data-preview-page="2">
+                <strong>Quality metrics</strong>
+                <p>Recall, MAP, NDCG, and coverage</p>
+                <div class="window-rows"><span>8 Airflow DAGs</span><span>Diversity</span><span>Explainability</span></div>
+                <em>ranked output</em>
+              </div>
+            </div>
+            <div class="stage-icons"><span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">.N</span>.NET</span><span><span class="skill-mark">RD</span>Redis</span><span><img src="pw/images/stack/Docker.svg" alt="" class="skill-logo">Docker</span></div>
+          </div>
+          <h3>ShopGraph</h3>
+          <p>Real-time e-commerce recommendation and ranking platform that ingests clickstream events, trains collaborative filtering models, explains recommendations, and serves APIs from Redis-backed outputs.</p>
+          <ul class="project-points">
+            <li>8 Airflow DAGs across ingestion, training, scoring, ranking, drift, warehouse refresh, and opportunities.</li>
+            <li>Recommendation quality tracking with Recall@K, Precision@K, MAP, NDCG, coverage, and diversity.</li>
+          </ul>
+          <div class="tag-list">
+            <span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">.N</span>.NET 8</span><span><span class="skill-mark">SP</span>Spark</span><span><span class="skill-mark">KF</span>Kafka</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">RD</span>Redis</span><span><span class="skill-mark">PG</span>PostgreSQL</span><span><img src="pw/images/stack/Docker.svg" alt="" class="skill-logo">Docker</span>
+          </div>
+          <a class="project-link" href="https://github.com/NitinReddy654/ShopGraph" target="_blank" rel="noreferrer">Repository &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-title">The stack behind my projects.</h2>
+        <p>I use these tools to build LLM workflows, ML models, data pipelines, APIs, dashboards, and reliability-focused systems.</p>
+      </div>
+
+      <div class="skill-showcase" aria-label="Skill focus areas">
+        <article class="skill-capability">
+          <span class="skill-capability-count">01</span>
+          <h3>LLM and RAG systems</h3>
+          <p>Agent workflows, retrieval, citations, evaluation loops, memory, and human review for GenAI products.</p>
+          <div class="skill-mini-cloud">
+            <span>LangGraph</span><span>LangChain</span><span>OpenAI</span><span>pgvector</span>
+          </div>
+        </article>
+        <article class="skill-capability">
+          <span class="skill-capability-count">02</span>
+          <h3>ML model building</h3>
+          <p>Forecasting, churn scoring, recommendation ranking, model tracking, feature work, and evaluation metrics.</p>
+          <div class="skill-mini-cloud">
+            <span>scikit-learn</span><span>PyTorch</span><span>MLflow</span><span>Spark</span>
+          </div>
+        </article>
+        <article class="skill-capability">
+          <span class="skill-capability-count">03</span>
+          <h3>Data platforms</h3>
+          <p>Batch pipelines, streaming contracts, warehouse models, quality checks, orchestration, and analytics marts.</p>
+          <div class="skill-mini-cloud">
+            <span>Airflow</span><span>dbt</span><span>Kafka</span><span>BigQuery</span>
+          </div>
+        </article>
+        <article class="skill-capability">
+          <span class="skill-capability-count">04</span>
+          <h3>Reliable APIs</h3>
+          <p>Backend services, microservices, auth, queues, cache, observability, tests, benchmarks, and deployment paths.</p>
+          <div class="skill-mini-cloud">
+            <span>FastAPI</span><span>Spring Boot</span><span>Docker</span><span>Kubernetes</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="skill-marquee" aria-label="Selected tools">
+        <div class="skill-track">
+          <span><span class="skill-mark">LG</span>LangGraph</span><span><span class="skill-mark">AI</span>OpenAI</span><span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">SK</span>scikit-learn</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">AF</span>Airflow</span><span><span class="skill-mark">dbt</span>dbt</span><span><span class="skill-mark">KF</span>Kafka</span><span><img src="pw/images/stack/React.png" alt="" class="skill-logo">React</span><span><img src="pw/images/stack/NodeJs.svg" alt="" class="skill-logo">Node.js</span><span><img src="pw/images/stack/Docker.svg" alt="" class="skill-logo">Docker</span><span><img src="pw/images/stack/K8s.svg" alt="" class="skill-logo">Kubernetes</span>
+          <span><span class="skill-mark">LG</span>LangGraph</span><span><span class="skill-mark">AI</span>OpenAI</span><span><span class="skill-mark">PY</span>Python</span><span><span class="skill-mark">SK</span>scikit-learn</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">AF</span>Airflow</span><span><span class="skill-mark">dbt</span>dbt</span><span><span class="skill-mark">KF</span>Kafka</span><span><img src="pw/images/stack/React.png" alt="" class="skill-logo">React</span><span><img src="pw/images/stack/NodeJs.svg" alt="" class="skill-logo">Node.js</span><span><img src="pw/images/stack/Docker.svg" alt="" class="skill-logo">Docker</span><span><img src="pw/images/stack/K8s.svg" alt="" class="skill-logo">Kubernetes</span>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-group">
+          <div class="skill-group-top">
+            <span>GenAI</span>
+            <h3>Generative AI and LLMs</h3>
+          </div>
+          <p>Tools I used for agents, RAG, evaluation, fine-tuning workflows, and grounded LLM features.</p>
+          <div class="skill-cloud">
+            <span><span class="skill-mark">LG</span>LangGraph</span><span><span class="skill-mark">LC</span>LangChain</span><span><span class="skill-mark">AI</span>OpenAI</span><span><span class="skill-mark">RAG</span>RAG</span><span><span class="skill-mark">MMR</span>MMR retrieval</span><span><span class="skill-mark">CH</span>ChromaDB</span><span><span class="skill-mark">PV</span>pgvector</span><span><span class="skill-mark">M0</span>mem0</span><span><span class="skill-mark">HF</span>Hugging Face</span><span><span class="skill-mark">HF</span>Transformers</span><span><span class="skill-mark">PF</span>PEFT</span><span><span class="skill-mark">LA</span>LoRA</span><span><span class="skill-mark">QL</span>QLoRA</span><span><span class="skill-mark">EV</span>LLM-as-a-Judge</span>
+          </div>
+        </article>
+        <article class="skill-group">
+          <div class="skill-group-top">
+            <span>APIs</span>
+            <h3>Backend and APIs</h3>
+          </div>
+          <p>Frameworks and service patterns I used for production-style APIs, auth, and microservice boundaries.</p>
+          <div class="skill-cloud">
+            <span><span class="skill-mark">FA</span>FastAPI</span><span><span class="skill-mark">UV</span>Uvicorn</span><span><span class="skill-mark">PD</span>Pydantic</span><span><span class="skill-mark">FL</span>Flask</span><span><span class="skill-mark">WT</span>Waitress</span><span><img src="pw/images/stack/NodeJs.svg" alt="" class="skill-logo">Node.js</span><span><img src="pw/images/stack/Express.png" alt="" class="skill-logo">Express</span><span><span class="skill-mark">JV</span>Java 17</span><span><span class="skill-mark">SB</span>Spring Boot</span><span><span class="skill-mark">SC</span>Spring Cloud Gateway</span><span><span class="skill-mark">EU</span>Eureka</span><span><span class="skill-mark">OF</span>OpenFeign</span><span><span class="skill-mark">.N</span>.NET 8</span><span><span class="skill-mark">JWT</span>JWT</span>
+          </div>
+        </article>
+        <article class="skill-group">
+          <div class="skill-group-top">
+            <span>ML</span>
+            <h3>Data engineering and MLOps</h3>
+          </div>
+          <p>Data and modeling tools I used for pipelines, features, forecasts, ranking, drift, and experiment tracking.</p>
+          <div class="skill-cloud">
+            <span><span class="skill-mark">AF</span>Airflow</span><span><span class="skill-mark">dbt</span>dbt</span><span><span class="skill-mark">AS</span>Astronomer</span><span><span class="skill-mark">SO</span>Soda</span><span><span class="skill-mark">BQ</span>BigQuery</span><span><span class="skill-mark">GCS</span>GCS</span><span><span class="skill-mark">PS</span>PySpark</span><span><span class="skill-mark">SP</span>Spark</span><span><span class="skill-mark">PD</span>pandas</span><span><span class="skill-mark">NP</span>NumPy</span><span><span class="skill-mark">SK</span>scikit-learn</span><span><span class="skill-mark">ML</span>MLflow</span><span><span class="skill-mark">DV</span>DVC</span><span><span class="skill-mark">GX</span>Great Expectations</span><span><span class="skill-mark">PF</span>Prefect</span><span><span class="skill-mark">TRL</span>TRL SFTTrainer</span>
+          </div>
+        </article>
+        <article class="skill-group">
+          <div class="skill-group-top">
+            <span>UI</span>
+            <h3>Frontend and product UI</h3>
+          </div>
+          <p>Frontend tools I used for dashboards, workflows, product screens, charts, and operational cockpits.</p>
+          <div class="skill-cloud">
+            <span><img src="pw/images/stack/React.png" alt="" class="skill-logo">React 18</span><span><span class="skill-mark">VT</span>Vite</span><span><img src="pw/images/stack/MaterialUI.svg" alt="" class="skill-logo">Material UI</span><span><img src="pw/images/stack/MaterialUI.svg" alt="" class="skill-logo">MUI Icons</span><span><span class="skill-mark">TQ</span>TanStack Query</span><span><span class="skill-mark">AX</span>Axios</span><span><span class="skill-mark">ST</span>Streamlit</span><span><img src="pw/images/stack/ChartJs.svg" alt="" class="skill-logo">Chart.js</span><span><img src="pw/images/stack/HTML.png" alt="" class="skill-logo">HTML</span><span><img src="pw/images/stack/CSS.png" alt="" class="skill-logo">CSS</span><span><img src="pw/images/stack/Javascript.svg" alt="" class="skill-logo">JavaScript</span>
+          </div>
+        </article>
+        <article class="skill-group">
+          <div class="skill-group-top">
+            <span>State</span>
+            <h3>Databases, streaming, and cache</h3>
+          </div>
+          <p>Storage and event systems I used for retrieval, transactional services, streaming, and low-latency reads.</p>
+          <div class="skill-cloud">
+            <span><span class="skill-mark">PG</span>PostgreSQL</span><span><span class="skill-mark">MY</span>MySQL</span><span><span class="skill-mark">SQ</span>SQLite</span><span><span class="skill-mark">RD</span>Redis</span><span><span class="skill-mark">KF</span>Kafka</span><span><span class="skill-mark">RP</span>Redpanda</span><span><img src="pw/images/stack/MongoDB.svg" alt="" class="skill-logo">MongoDB</span><span><span class="skill-mark">ES</span>Elasticsearch</span><span><span class="skill-mark">IX</span>InfluxDB</span><span><span class="skill-mark">MI</span>MinIO</span><span><span class="skill-mark">PR</span>Prisma ORM</span><span><span class="skill-mark">SQL</span>SQLModel</span><span><span class="skill-mark">AL</span>Alembic</span><span><span class="skill-mark">HB</span>Hibernate</span>
+          </div>
+        </article>
+        <article class="skill-group">
+          <div class="skill-group-top">
+            <span>Ops</span>
+            <h3>Infrastructure and observability</h3>
+          </div>
+          <p>Operational tooling I used for containers, deployments, CI, telemetry, tracing, testing, and API contracts.</p>
+          <div class="skill-cloud">
+            <span><img src="pw/images/stack/Docker.svg" alt="" class="skill-logo">Docker</span><span><img src="pw/images/stack/Docker.svg" alt="" class="skill-logo">Docker Compose</span><span><img src="pw/images/stack/K8s.svg" alt="" class="skill-logo">Kubernetes</span><span><span class="skill-mark">TF</span>Terraform</span><span><img src="pw/images/stack/Github.svg" alt="" class="skill-logo">GitHub Actions</span><span><span class="skill-mark">PM</span>Prometheus</span><span><span class="skill-mark">GF</span>Grafana</span><span><span class="skill-mark">LF</span>Langfuse</span><span><span class="skill-mark">SL</span>structlog</span><span><span class="skill-mark">MC</span>Micrometer</span><span><span class="skill-mark">ZK</span>Zipkin</span><span><span class="skill-mark">OA</span>OpenAPI</span><span><span class="skill-mark">PT</span>pytest</span><span><span class="skill-mark">JS</span>Jest</span><span><span class="skill-mark">ST</span>Supertest</span><span><span class="skill-mark">RF</span>ruff</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Want to dig into the code?</h2>
+        <p>I keep my repositories organized so the READMEs, APIs, tests, benchmarks, and deployment files are easy to inspect directly.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="https://github.com/NitinReddy654" target="_blank" rel="noreferrer">My GitHub</a>
+        <a class="btn secondary" href="https://github.com/NitinReddy654/Portfolio" target="_blank" rel="noreferrer">This site repo</a>
+      </div>
+    </section>
+  </main>
   <script>
-    var typeData = new Typed(".role", {
-      strings: [
-        "Full Stack Developer",
-        "Web Developer",
-        "UI-UX Designer",
-        "Backend Developer",
-        "Coder",
-      ],
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 80,
-      backDelay: 1000,
+    const profileDialog = document.getElementById("profile-photo-dialog");
+    const openProfilePhoto = document.querySelector("[data-photo-open]");
+    const closeProfilePhoto = document.querySelector("[data-photo-close]");
+
+    if (profileDialog && openProfilePhoto && closeProfilePhoto) {
+      openProfilePhoto.addEventListener("click", () => {
+        if (typeof profileDialog.showModal === "function") {
+          profileDialog.showModal();
+        } else {
+          profileDialog.setAttribute("open", "");
+        }
+      });
+
+      closeProfilePhoto.addEventListener("click", () => {
+        if (typeof profileDialog.close === "function") {
+          profileDialog.close();
+        } else {
+          profileDialog.removeAttribute("open");
+        }
+      });
+
+      profileDialog.addEventListener("click", (event) => {
+        if (event.target === profileDialog && typeof profileDialog.close === "function") {
+          profileDialog.close();
+        }
+      });
+    }
+
+    document.querySelectorAll("[data-project-preview]").forEach((preview) => {
+      const tabs = Array.from(preview.querySelectorAll("[data-preview-tab]"));
+      const pages = Array.from(preview.querySelectorAll("[data-preview-page]"));
+
+      const showPreviewPage = (activeIndex) => {
+        tabs.forEach((tab, index) => {
+          const isActive = index === activeIndex;
+          tab.classList.toggle("active", isActive);
+          tab.setAttribute("aria-pressed", String(isActive));
+        });
+
+        pages.forEach((page, index) => {
+          page.classList.toggle("active", index === activeIndex);
+        });
+      };
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => showPreviewPage(index));
+      });
     });
   </script>
 </body>

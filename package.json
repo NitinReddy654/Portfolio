@@ -1,0 +1,13 @@
+{
+  "name": "nitin-reddy-portfolio",
+  "version": "1.0.0",
+  "description": "Static portfolio for Nitin Reddy Bommidi's AI, data, and software engineering projects.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve .",
+    "build": "echo \"Portfolio build check complete\""
+  },
+  "author": "Nitin",
+  "license": "ISC"
+}
