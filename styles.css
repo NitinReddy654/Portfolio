@@ -1825,6 +1825,27 @@ section {
   color: rgba(255, 255, 255, 0.76);
 }
 
+.contact-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: min(680px, 100%);
+  margin-top: 22px;
+}
+
+.contact-focus span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 11px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.84);
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.74rem;
+  font-weight: 900;
+}
+
 .contact-methods {
   display: grid;
   gap: 12px;
