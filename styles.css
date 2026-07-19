@@ -1032,6 +1032,11 @@ section {
   border-top: 5px solid var(--teal);
 }
 
+.project-card.ml-card {
+  --project-accent: var(--green);
+  border-top: 5px solid var(--green);
+}
+
 .project-topline {
   grid-area: meta;
   display: flex;
@@ -1105,6 +1110,15 @@ section {
   background-size: 100% 100%, 28px 28px, 28px 28px, 100% 100%;
 }
 
+.ml-card .project-stage {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.13), transparent 28%),
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(47, 133, 90, 0.24), rgba(37, 99, 235, 0.08));
+  background-size: 100% 100%, 28px 28px, 28px 28px, 100% 100%;
+}
+
 .project-stage::before {
   content: "";
   position: absolute;
@@ -1150,6 +1164,10 @@ section {
 
 .data-card .stage-main {
   background: var(--teal);
+}
+
+.ml-card .stage-main {
+  background: var(--green);
 }
 
 .stage-a {
@@ -1504,6 +1522,10 @@ section {
 
 .data-card .skill-mark {
   background: linear-gradient(135deg, var(--teal), var(--green));
+}
+
+.ml-card .skill-mark {
+  background: linear-gradient(135deg, var(--green), var(--blue));
 }
 
 .project-link {
